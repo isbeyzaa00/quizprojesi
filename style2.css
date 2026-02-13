@@ -1,0 +1,47 @@
+:root {
+    --primary-gold: #c5a059; /* Altın Tonu */
+    --dark-slate: #2d3436;
+    --soft-white: #ffffff;
+}
+
+#quiz-container {
+    max-width: 600px;
+    margin: 100px auto;
+    background: var(--soft-white);
+    padding: 30px;
+    /* Teknik Gereksinim: box-shadow ve radius kullanımı*/
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+/* Buton Stilleri ve Hover Efektleri */
+#start-btn, .option-btn {
+    background-color: var(--dark-slate);
+    color: var(--primary-gold);
+    border: 2px solid var(--primary-gold);
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease; /* Yumuşak geçiş */
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.option-btn:hover {
+    /* Teknik Gereksinim: Hover efektleri  */
+    background-color: var(--primary-gold);
+    color: var(--soft-white);
+    transform: scale(1.02);
+}
+
+.hidden {
+    display: none;
+}
+
+#score-text {
+    font-size: 2.5rem;
+    color: var(--primary-gold);
+    font-weight: bold;
+}
